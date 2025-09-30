@@ -1,6 +1,6 @@
 
 import { Button } from '@/components/ui/button';
-import { FaBoxes, FaHistory ,FaCloudDownloadAlt, FaTruck, FaHospitalUser} from "react-icons/fa";
+import { FaBoxes, FaHistory , FaTruck, FaHospitalUser} from "react-icons/fa";
 import { MdSpaceDashboard, MdCategory, MdOutlineSecurity } from "react-icons/md";
 import { AiFillInteraction } from "react-icons/ai";
 import { HiClipboardDocumentList } from "react-icons/hi2";
